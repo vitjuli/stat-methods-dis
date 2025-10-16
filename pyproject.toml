@@ -1,0 +1,12 @@
+[project]
+name = "stat-methods-dis"
+version = "1.0.0"
+description = "Course repository for Statistical Methods for Data-Intensive Science (Cambridge, 2025)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "scipy",
+]
